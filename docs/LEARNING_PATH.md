@@ -45,11 +45,11 @@ The project is built in milestones. Each one adds a working piece, introduces a 
 **Concepts:** images and containers, environment-based configuration, secrets, continuous integration.
 **Explain it back:** What goes in an environment variable and what must never be committed? What does the CI pipeline guarantee?
 
-## M7: React web client
+## M7: Desktop app (React + Electron)
 
-**Build:** day, calendar and progress screens against the API.
-**Concepts:** calling a REST API with tokens, handling expired tokens, CORS.
-**Explain it back:** What is CORS and why does the browser enforce it? How does the client use the refresh token?
+**Build:** day, calendar and progress screens in React, packaged as a Linux desktop app with Electron.
+**Concepts:** calling a REST API with tokens, handling expired tokens, CORS, Electron's main and renderer processes, packaging an app.
+**Explain it back:** What is CORS and why does it still matter inside Electron? What do the main and renderer processes do? How does the client use the refresh token?
 
 ## M8: Android app and widget
 
