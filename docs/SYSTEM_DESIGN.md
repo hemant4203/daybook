@@ -120,3 +120,4 @@ Each feature package holds its own controller, service, repository and DTOs, whi
 - Backend in a Docker image, run with docker-compose locally (API and PostgreSQL).
 - Hosted on Render, the same platform as PathWise. The web client goes on Vercel.
 - GitHub Actions builds and runs the tests on every push.
+- The desktop client is packaged for Linux with Electron (for example as an AppImage or RPM) and is not hosted anywhere.
