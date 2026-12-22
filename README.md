@@ -15,7 +15,7 @@ A productivity calendar with an offline-first Android app. You list each day's t
 ## Architecture
 
 ```
- Android app (Java)              React web app (Fedora browser)
+ Android app (Java)              Desktop app (React + Electron)
  Room (offline cache)            talks to the API directly
  WorkManager (sync)
  Widget (heatmap bitmap)
@@ -40,7 +40,7 @@ A productivity calendar with an offline-first Android app. You list each day's t
 | Tests | JUnit 5, Mockito, Spring Boot Test, Testcontainers |
 | Packaging | Maven, Docker, docker-compose |
 | CI | GitHub Actions |
-| Web client | React |
+ Desktop client | React, packaged with Electron |
 | Android client | Java, Retrofit, Room, WorkManager, AppWidgetProvider |
 
 ## Repository layout
@@ -52,7 +52,7 @@ daybook/
     SYSTEM_DESIGN.md      domain rules, data model, API, sync design
     LEARNING_PATH.md      milestones with concepts and explain-it-back questions
   backend/                Spring Boot service (added in milestone 1)
-  web/                    React client (milestone 7)
+  desktop/                React + Electron app (milestone 7)
   android/                Android app and widget (milestone 8)
 ```
 
@@ -65,6 +65,6 @@ daybook/
 - [ ] M4 Hours, stats and heatmap APIs
 - [ ] M5 Sync API
 - [ ] M6 Docker, CI and deployment
-- [ ] M7 React web client
+- [ ] M7 Desktop app (React + Electron)
 - [ ] M8 Android app and widget
 - [ ] M9 Polish: README screenshots, API docs, demo data
